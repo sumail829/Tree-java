@@ -1,6 +1,6 @@
 import java.util.*;
 
-
+//When to use BFS: Level-order traversal, shortest path in an unweighted graph, and finding nodes at a particular tree depth.
 class LevelOrder{
     static class Node{
         int data;
