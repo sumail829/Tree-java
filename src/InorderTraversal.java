@@ -1,5 +1,6 @@
 import java.util.*;
 //so first leftchild->root->rightchild
+//Inorder instead: When you want sorted values from a Binary Search Tree.
 
 class InorderTraversal{
     static class Node{
