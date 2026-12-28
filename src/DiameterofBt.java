@@ -10,7 +10,6 @@ import java.util.*;
 //            this.data=data;
 //        }
 //    }
-
 //    static int diameterOfBinaryTree(Node root) {
 //        if(root ==null){
 //            return 0;
@@ -67,6 +66,8 @@ import java.util.*;
 
             int leftHeight = height(root.left);
             int rightHeight = height(root.right);
+            System.out.println(leftHeight);
+            System.out.println(rightHeight);
 
             // Calculate diameter passing through current node
             diameter = Math.max(diameter, leftHeight + rightHeight);
@@ -77,11 +78,11 @@ import java.util.*;
         public static void main(String[] args){
             Node root=new Node(40);
             root.left=new Node(43);
-            root.left.left=new Node(23);
-            root.left.right=new Node(21);
+//            root.left.left=new Node(23);
+//            root.left.right=new Node(21);
             root.right=new Node(32);
-            root.right.left=new Node(34);
-            root.right.right=new Node (44);
+//            root.right.left=new Node(34);
+//            root.right.right=new Node (44);
             System.out.print(diameterOfBinaryTree(root));
         }
     }
