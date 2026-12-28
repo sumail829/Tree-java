@@ -47,6 +47,10 @@ class MaxWidth{
             return 0;
         }
         Queue<Pair> queue = new LinkedList<>();
+
+//        Pair firstPair = new Pair(root, 0);
+//
+//        queue.offer(firstPair);
         queue.offer(new Pair(root, 0));
         int maxWidth = 0;
 
