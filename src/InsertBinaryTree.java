@@ -23,6 +23,7 @@ class InsertBinaryTree{
         else if (val > root.data) {
             root.right = insertIntoBST(root.right, val);
         }
+
         return root;
 
 
